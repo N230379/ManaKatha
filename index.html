@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ManaKatha | Every Creation Tells a Story</title>
+  <meta name="description" content="Discover personalised gifts, handmade creations and meaningful keepsakes at ManaKatha.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- 1. HEADER AND NAVIGATION -->
+  <header class="site-header" id="top">
+    <nav class="navbar container">
+      <a href="#home" class="logo">Mana<span>Katha.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#products">Collections</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#find-us">Find Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <span class="cart-count">Cart (<span id="cartCount">0</span>)</span>
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">☾</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 2. HERO SECTION -->
+    <section class="hero section-padding" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">A LITTLE ART. A LOT OF HEART.</p>
+
+          <h1>Make every moment <span>meaningful.</span></h1>
+
+          <p id="greeting" class="greeting"></p>
+
+          <p class="hero-description">
+            From personalised gifts to handmade treasures,
+            we turn your beautiful thoughts into creations
+            made just for you.
+          </p>
+
+          <p class="tagline">Every creation tells a story.</p>
+
+          <div class="hero-buttons">
+            <a href="#products" class="btn btn-primary">Explore Collections</a>
+            <a href="#about" class="btn btn-outline">Our Story</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=80"
+            alt="Colourful creative art and handmade craft materials">
+          <div class="image-note">Made with love ♡</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT / OUR STORY -->
+    <section class="about section-padding" id="about">
+      <div class="container about-grid">
+        <div class="about-image">
+          <img
+            src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=80"
+            alt="Creative handmade art and craft workspace">
+        </div>
+
+        <div class="about-content">
+          <p class="eyebrow">A STORY BEHIND EVERY CREATION</p>
+          <h2>Welcome to <span>ManaKatha</span></h2>
+
+          <p>
+            ManaKatha is a creative space where memories,
+            imagination and handmade art come together.
+            We create personalised gifts, keepsakes,
+            crochet pieces, customised accessories and
+            thoughtfully selected handloom collections.
+            Every creation is designed to make someone's
+            special moment even more memorable.
+          </p>
+
+          <h3>Why choose us?</h3>
+          <ul class="feature-list">
+            <li>Thoughtfully personalised creations</li>
+            <li>Handmade with care and creativity</li>
+            <li>Unique gifts for every celebration</li>
+            <li>Beautiful details and meaningful designs</li>
+          </ul>
+
+          <h3>How it works</h3>
+          <ol class="steps-list">
+            <li>Choose your favourite creation.</li>
+            <li>Share your personalisation details.</li>
+            <li>We craft it and prepare your order.</li>
+            <li>Your special creation is ready!</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PRODUCTS / COLLECTIONS -->
+    <section class="products section-padding" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">MADE TO MAKE YOU SMILE</p>
+          <h2>Explore Our <span>Collections</span></h2>
+          <p>Little treasures, created with a personal touch.</p>
+        </div>
+
+        <div class="filter-buttons" id="filterButtons">
+          <button class="filter-btn active" data-category="all">All</button>
+          <button class="filter-btn" data-category="gifts">Personalised Gifts</button>
+          <button class="filter-btn" data-category="handmade">Handmade</button>
+          <button class="filter-btn" data-category="fashion">Fashion</button>
+        </div>
+
+        <p id="cartMessage" class="cart-message" aria-live="polite"></p>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Product cards are generated by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PRICING TABLE -->
+    <section class="pricing section-padding" id="pricing">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">SOMETHING SPECIAL FOR EVERYONE</p>
+          <h2>Our <span>Starting Prices</span></h2>
+          <p>Every order can be customised to your preferences.</p>
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <caption>ManaKatha collection price guide</caption>
+            <thead>
+              <tr>
+                <th>Collection</th>
+                <th>Includes</th>
+                <th>Starting Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Personalised Gifts</td>
+                <td>Custom name and photo gifts</td>
+                <td>₹299</td>
+              </tr>
+              <tr>
+                <td>Memory Keepsakes</td>
+                <td>Memory frames and albums</td>
+                <td>₹499</td>
+              </tr>
+              <tr>
+                <td>Handmade Crochet</td>
+                <td>Flowers and small creations</td>
+                <td>₹249</td>
+              </tr>
+              <tr>
+                <td>Customised Hampers</td>
+                <td>Curated celebration gifts</td>
+                <td>₹699</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="price-note">Prices shown are sample academic-project prices.</p>
+      </div>
+    </section>
+
+    <!-- 6. FIND US / WATCH US -->
+    <section class="find-us section-padding" id="find-us">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">COME SAY HELLO</p>
+          <h2>Find <span>Our Creative Space</span></h2>
+          <p>Explore the world of handmade creativity with us.</p>
+        </div>
+
+        <div class="map-container">
+          <iframe
+            title="Map showing handmade gift shops in India"
+            src="https://www.google.com/maps?q=handmade%20gift%20shops%20India&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT / ORDER ENQUIRY -->
+    <section class="contact section-padding" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-content">
+          <p class="eyebrow">LET'S CREATE SOMETHING BEAUTIFUL</p>
+          <h2>Have an idea? <span>Let's make it!</span></h2>
+
+          <p>
+            Tell us what you have in mind. Whether it is a
+            birthday surprise, a memory frame or a handmade
+            gift, we would love to hear from you.
+          </p>
+
+          <p><strong>Email:</strong>
+            <a href="mailto:hello@manakatha.example">hello@manakatha.example</a>
+          </p>
+
+          <div class="social-links">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="external-link">Instagram</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="external-link">LinkedIn</a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="external-link">GitHub</a>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <h3>Send an Enquiry</h3>
+
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name">
+          <small class="error" id="nameError"></small>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email">
+          <small class="error" id="emailError"></small>
+
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us what you would like to create..."></textarea>
+          <small class="error" id="messageError"></small>
+
+          <button type="submit" class="btn btn-primary">Send Enquiry</button>
+          <p id="formSuccess" class="form-success" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 8. FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#home" class="logo">Mana<span>Katha.</span></a>
+      <p>Every creation tells a story.</p>
+      <p>© <span id="currentYear"></span> ManaKatha. All rights reserved.</p>
+      <a href="#top" class="back-top">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+</body>
+</html>
