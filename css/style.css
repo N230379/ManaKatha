@@ -812,3 +812,13 @@ h2 {
 p {
     line-height: 1.7;
 }
+/* Navigation Hover Effects */
+
+nav a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #89977d;
+}
