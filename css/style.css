@@ -853,3 +853,21 @@ html {
     max-width: 800px;
     border-radius: 10px;
 }
+/* ManaKatha Audio Section */
+.audio-section {
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.audio-section h2 {
+    margin-bottom: 10px;
+}
+
+.audio-section p {
+    margin-bottom: 20px;
+}
+
+.audio-section audio {
+    width: 100%;
+    max-width: 500px;
+}
