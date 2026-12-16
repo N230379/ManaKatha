@@ -822,3 +822,19 @@ nav a {
 nav a:hover {
     color: #89977d;
 }
+/* Button Styling */
+
+button {
+    background-color: #89977d;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #65765c;
+    transform: translateY(-3px);
+}
