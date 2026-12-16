@@ -838,3 +838,8 @@ button:hover {
     background-color: #65765c;
     transform: translateY(-3px);
 }
+/* Smooth Scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
