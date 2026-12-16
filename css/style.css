@@ -797,5 +797,18 @@ body.dark .find-us {
     .why-choose {
         padding: 55px 6%;
     }
+}
+/* Improved Heading Typography */
 
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    letter-spacing: 0.5px;
+}
+
+h2 {
+    font-weight: 600;
+}
+
+p {
+    line-height: 1.7;
 }
