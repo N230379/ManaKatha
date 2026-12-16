@@ -843,3 +843,13 @@ button:hover {
 html {
     scroll-behavior: smooth;
 }
+.video-section {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.video-section video {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 10px;
+}
