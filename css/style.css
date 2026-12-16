@@ -871,3 +871,17 @@ html {
     width: 100%;
     max-width: 500px;
 }
+
+.youtube-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.youtube-section iframe {
+    width: 100%;
+    max-width: 560px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: none;
+    border-radius: 12px;
+}
